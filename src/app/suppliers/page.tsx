@@ -37,7 +37,7 @@ export default function SuppliersPage() {
     
     const res = await addSupplierAction(formData);
     if (res.success && res.data) {
-      setSuppliers(prev => [...prev, res.data]);
+      setSuppliers(prev => [...prev, res.data as Supplier]);
       setIsModalOpen(false);
       setFormData({ name: "", contact_person: "", phone: "", email: "", address: "", status: "Active" });
     } else {
