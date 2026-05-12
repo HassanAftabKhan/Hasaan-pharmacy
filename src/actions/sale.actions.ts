@@ -6,7 +6,7 @@ import { revalidatePath } from "next/cache";
 
 export async function createSaleAction(
   cashierId: string, 
-  items: Omit<SaleItem, 'id' | 'totalPrice'>[], 
+  items: Omit<SaleItem, 'id' | 'total_price' | 'sale_id'>[], 
   paymentMethod: 'Cash' | 'Card'
 ) {
   try {
